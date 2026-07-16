@@ -1,4 +1,4 @@
-"""Configuration for the LLM Council."""
+"""Configuration for the LLM Anjuman."""
 
 import os
 from dotenv import load_dotenv
